@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heritage Bites | Smart Reservation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .table-map { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin: 30px 0; }
+        .table-card { background: #FDF7ED; border: 2px solid #C49A6C; border-radius: 16px; padding: 15px; text-align: center; cursor: pointer; }
+        .table-card.booked { background: #6B4226; color: #FDF7ED; cursor: not-allowed; }
+        .table-card.selected { background: #8B5A2B; color: white; }
+        .res-step { display: none; }
+        .res-step.active-step { display: block; }
+    </style>
+</head>
+<body>
+    <!-- SAME HEADER -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="index.html"><span class="logo-brown">Heritage</span> <span class="logo-cream">Bites</span></a></div>
+            <div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="booking.html">Book Table</a><a href="reservation-ui.html" class="active">Reserve</a></div>
+            <div class="nav-icons"><div class="cart-icon" id="cartIcon"><i class="fas fa-shopping-basket"></i><span class="cart-count" id="cartCount">0</span></div><div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div></div>
+        </div>
+    </nav>
+    <div class="cart-drawer" id="cartDrawer"><div class="cart-header"><h3>Cart</h3><button class="close-cart" id="closeCartBtn">&times;</button></div><div class="cart-items" id="cartItemsList"></div></div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <!-- END HEADER -->
+
+    <div class="container" style="max-width: 900px; margin: 140px auto 60px;">
+        <div class="booking-card"><h2>Visual Table Reservation</h2>
+            <div id="step1" class="res-step active-step"><h3>Step 1: Date & Time</h3><input type="date" id="resDate"><select id="resTime"><option>07:00 PM</option><option>08:00 PM</option><option>09:00 PM</option></select><select id="resGuests"><option>2</option><option>4</option><option>6</option></select><button id="toStep2" class="btn-brown">Continue</button></div>
+            <div id="step2" class="res-step"><h3>Step 2: Pick a Table</h3><div id="tableMap" class="table-map"></div><button id="toStep3" class="btn-brown" disabled>Next</button></div>
+            <div id="step3" class="res-step"><h3>Step 3: Your Details</h3><input type="text" id="resName" placeholder="Full Name"><input type="email" id="resEmail" placeholder="Email"><input type="tel" id="resPhone" placeholder="Phone"><label><input type="checkbox" id="specialOccasion"> Birthday/Anniversary</label><label><input type="checkbox" id="specialOccasion"> parties</label> <br><br><button id="confirmResBtn" class="btn-brown">Confirm Reservation</button></div>
+            <div id="step4" class="res-step"><h3>Reservation Confirmed!</h3><div id="confirmSummary"></div><button id="resetResBtn" class="btn-cream">Done</button></div>
+        </div>
+    </div>
+
+    <!-- SAME FOOTER -->
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Heritage Bites</h3>
+                <p>Where tradition meets taste, served with love.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Flavor Street, Foodie Nagar</p>
+                <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fas fa-envelope"></i> hello@heritagebites.com</p>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2025 Heritage Bites – All rights reserved.</div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', () => { if(typeof initAdvancedReservation === 'function') initAdvancedReservation(); });</script>
+</body>
+</html>

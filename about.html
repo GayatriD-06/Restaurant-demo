@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heritage Bites | About</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- SAME HEADER -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="index.html"><span class="logo-brown">Heritage</span> <span class="logo-cream">Bites</span></a></div>
+            <div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html" class="active">About</a><a href="gallery.html">Gallery</a><a href="booking.html">Book Table</a><a href="reservation-ui.html">Reserve</a></div>
+            <div class="nav-icons"><div class="cart-icon" id="cartIcon"><i class="fas fa-shopping-basket"></i><span class="cart-count" id="cartCount">0</span></div><div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div></div>
+        </div>
+    </nav>
+    <div class="cart-drawer" id="cartDrawer"><div class="cart-header"><h3>Your Order</h3><button class="close-cart" id="closeCartBtn">&times;</button></div><div class="cart-items" id="cartItemsList"></div><div class="cart-footer"><button class="btn-continue" id="continueShoppingBtn">Continue</button></div></div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <!-- END HEADER -->
+
+    <section class="page-header about-header"><div class="container"><h1>Our Story</h1><p>Since 1998, serving soulful food & warm smiles.</p></div></section>
+    
+    <div class="container about-grid">
+        <div class="about-text"><h2>Heritage & Heart</h2><p>Heritage Bites was born from a passion for traditional family recipes passed down through generations. Every dish tells a story of warmth, authenticity, and togetherness.</p></div>
+        <div class="about-img"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=500" alt="Restaurant interior"></div>
+    </div>
+    
+    <div class="container chef-section"><div class="chef-img"><img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?w=400" alt="Chef"></div><div class="chef-bio"><h2>Chef Arjun Mehta</h2><p><i>"Cooking is my way of preserving tradition while innovating for the future."</i></p><p>Award-winning chef with 20+ years of experience.</p></div></div>
+    
+    <div class="container values"><div class="value-card"><i class="fas fa-leaf"></i><h3>Fresh & Local</h3><p>Farm-to-table ingredients.</p></div><div class="value-card"><i class="fas fa-heart"></i><h3>Authentic Recipes</h3><p>Time-honored flavors.</p></div><div class="value-card"><i class="fas fa-smile"></i><h3>Warm Hospitality</h3><p>You're family here.</p></div></div>
+
+    <!-- SAME FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col"><h3>Heritage Bites</h3><p>Where tradition meets taste, served with love.</p></div>
+            <div class="footer-col"><h4>Contact</h4><p><i class="fas fa-map-marker-alt"></i> 123 Flavor Street, Foodie Nagar</p><p><i class="fas fa-phone"></i> +91 98765 43210</p></div>
+            <div class="footer-col"><div class="social-icons"><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-facebook-f"></i></a></div></div>
+        </div>
+        <div class="footer-bottom">© 2025 Heritage Bites – All rights reserved.</div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

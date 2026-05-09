@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heritage Bites | Booking</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ========== HEADER (SAME FOR ALL PAGES) ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo"><a href="index.html"><span class="logo-brown">Heritage</span> <span class="logo-cream">Bites</span></a></div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="booking.html" class="active">Book Table</a>
+                <a href="reservation-ui.html">Reserve</a>
+            </div>
+            <div class="nav-icons">
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-basket"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== COMPLETE CART DRAWER (Same as index.html) ========== -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Order <i class="fas fa-utensils"></i></h3>
+            <button class="close-cart" id="closeCartBtn">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItemsList">
+            <!-- dynamic cart items -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Subtotal:</span>
+                <span id="cartSubtotal">₹0</span>
+            </div>
+            <div class="cart-tax">
+                <span>GST (10%):</span>
+                <span id="cartTax">₹0</span>
+            </div>
+            <div class="cart-grand">
+                <span>Total:</span>
+                <span id="cartTotal">₹0</span>
+            </div>
+            <button class="btn-checkout" id="checkoutBtn">Proceed to Reservation</button>
+            <button class="btn-continue" id="continueShoppingBtn">Continue Shopping</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <!-- ========== END HEADER ========== -->
+
+    <!-- ========== BOOKING FORM CONTENT ========== -->
+    <div class="container booking-page">
+        <div class="booking-card">
+            <h2>Reserve Your Table</h2>
+            <form id="bookingForm">
+                <input type="text" id="fullname" placeholder="Full Name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="tel" id="phone" placeholder="Phone" required>
+                <input type="date" id="date" required>
+                <select id="time">
+                    <option>11:00 AM</option>
+                    <option>12:00 PM</option>
+                    <option>01:00 PM</option>
+                    <option>07:00 PM</option>
+                    <option>08:00 PM</option>
+                    <option>09:00 PM</option>
+                </select>
+                <select id="guests">
+                    <option>1</option><option>2</option><option>3</option>
+                    <option>4</option><option>5</option><option>6</option>
+                    <option>7</option><option>8</option><option>9</option><option>10</option>
+                </select>
+                <div style="margin: 15px 0;">
+                    <label style="margin-right: 20px;">Indoor
+                        <input type="radio" name="pref" value="Indoor"> 
+                    </label>
+                    <label>Outdoor
+                        <input type="radio" name="pref" value="Outdoor"> 
+                    </label>
+                </div>
+                <textarea id="requests" rows="3" placeholder="Special requests (allergies, celebrations, etc.)"></textarea>
+                <button type="submit" class="btn-brown">Book Now</button>
+            </form>
+            <div id="bookingStatus" class="status-msg"></div>
+        </div>
+    </div>
+    <!-- ========== END BOOKING CONTENT ========== -->
+
+    <!-- ========== FOOTER (SAME FOR ALL PAGES) ========== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Heritage Bites</h3>
+                <p>Where tradition meets taste, served with love.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Flavor Street, Foodie Nagar</p>
+                <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fas fa-envelope"></i> hello@heritagebites.com</p>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">© 2025 Heritage Bites – All rights reserved.</div>
+    </footer>
+    <!-- ========== END FOOTER ========== -->
+
+    <script src="main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => { 
+            if(typeof initBookingForm === 'function') initBookingForm(); 
+        });
+    </script>
+</body>
+</html>
